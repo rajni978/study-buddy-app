@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Buddy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Study Buddy</h1>
+        <button onclick="toggleTheme()" class="theme-btn"> Toggle Light/Dark</button>
+       
+         <!-- Pomodoro Timer -->
+          <div class="card">
+            <h2>Pomodoro Timer</h2>
+            <h3 id="timer">25:00</h3>
+            <button onclick="startTimer()">Start</button>
+            <button onclick="resetTimer()">Reset</button>
+          </div>
+
+          <!-- To Do List -->
+
+          <div class="card">
+            <h2>To-Do List</h2>
+
+            <div class="input-group">
+                <input type="text" id="taskInput" placeholder="Add Task">
+                <button onclick="addTask()">Add</button>
+                </div>
+
+                <div id="taskList"></div>
+                
+                    <!-- progress-bar -->
+                    <div class="progress-bar">
+                    <div class="progress" id="progress"></div>
+                </div>
+                </div>
+
+            <!-- Qoute -->
+             <div class="card">
+                <p id="quote" class="quote"></p>
+             </div>
+
+         </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
